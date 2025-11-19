@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="Desarrollador">#EB02CBFA</color>
+    <color name="promedio">#1DD002</color>
+    <color name="regresar">#F60303</color>
+    <color name="sacarpromedio">#F8E402</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="hind">#FE0B0909</color>
+    <color name="irAPromedio">#B4333131</color>
+    <color name="red">#CFED0D0D</color>
+
+</resources>
